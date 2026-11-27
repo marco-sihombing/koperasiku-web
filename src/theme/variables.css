@@ -1,0 +1,10 @@
+:root {
+  --ion-color-primary: #16a34a;
+  --ion-color-primary-rgb: 22, 163, 74;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #138f41;
+  --ion-color-primary-tint: #2eae5f;
+
+  --ion-font-family: "Inter", sans-serif;
+}
